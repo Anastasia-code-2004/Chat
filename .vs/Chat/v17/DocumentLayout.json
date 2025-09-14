@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naaan\\source\\Chat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\services\\roomservice\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\services\\roomservice\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\services\\roomservice\\iroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\services\\roomservice\\iroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\models\\roommember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\models\\roommember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\models\\roommessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\models\\roommessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\helpers\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\helpers\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\services\\messageservice\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\services\\messageservice\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\helpers\\results\\messageresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\helpers\\results\\messageresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\services\\messageservice\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\services\\messageservice\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\services\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\services\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\services\\authservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\services\\authservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\helpers\\results\\authresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\helpers\\results\\authresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\helpers\\results\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\helpers\\results\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|c:\\users\\naaan\\source\\chat\\chatapi\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3475389D-B9E1-4296-8BEE-3F1972E7FD70}|ChatApi\\ChatApi.csproj|solutionrelative:chatapi\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Helpers\\ValidationHelper.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\ValidationHelper.cs",
+              "RelativeToolTip": "ChatApi\\Helpers\\ValidationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T21:03:10.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MessageService.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\MessageService\\MessageService.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Services\\MessageService\\MessageService.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\MessageService\\MessageService.cs",
+              "RelativeToolTip": "ChatApi\\Services\\MessageService\\MessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T20:50:19.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MessageResult.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\Results\\MessageResult.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Helpers\\Results\\MessageResult.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\Results\\MessageResult.cs",
+              "RelativeToolTip": "ChatApi\\Helpers\\Results\\MessageResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:19:34.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoomMember.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\RoomMember.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Models\\RoomMember.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\RoomMember.cs",
+              "RelativeToolTip": "ChatApi\\Models\\RoomMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:35:56.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoomMessage.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\RoomMessage.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Models\\RoomMessage.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\RoomMessage.cs",
+              "RelativeToolTip": "ChatApi\\Models\\RoomMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:38:44.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatRoom.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\ChatRoom.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Models\\ChatRoom.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\ChatRoom.cs",
+              "RelativeToolTip": "ChatApi\\Models\\ChatRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:35:22.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\RoomService\\RoomService.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Services\\RoomService\\RoomService.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\RoomService\\RoomService.cs",
+              "RelativeToolTip": "ChatApi\\Services\\RoomService\\RoomService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:53:48.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRoomService.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\RoomService\\IRoomService.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Services\\RoomService\\IRoomService.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\RoomService\\IRoomService.cs",
+              "RelativeToolTip": "ChatApi\\Services\\RoomService\\IRoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:53:31.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "ChatApi\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:29:42.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\MessageService\\IMessageService.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Services\\MessageService\\IMessageService.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\MessageService\\IMessageService.cs",
+              "RelativeToolTip": "ChatApi\\Services\\MessageService\\IMessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T20:49:42.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Dtos\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Dtos\\Auth\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Dtos\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "ChatApi\\Dtos\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:54:28.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Dtos\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Dtos\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Dtos\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "ChatApi\\Dtos\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T20:47:44.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ChatApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T20:43:47.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\AuthService\\AuthService.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Services\\AuthService\\AuthService.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\AuthService\\AuthService.cs",
+              "RelativeToolTip": "ChatApi\\Services\\AuthService\\AuthService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T19:18:38.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\AuthService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Services\\AuthService\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Services\\AuthService\\IAuthService.cs",
+              "RelativeToolTip": "ChatApi\\Services\\AuthService\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T19:18:22.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "ChatApi\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T20:53:31.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthResult.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\Results\\AuthResult.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Helpers\\Results\\AuthResult.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\Results\\AuthResult.cs",
+              "RelativeToolTip": "ChatApi\\Helpers\\Results\\AuthResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:18:53.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ValidationResult.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\Results\\ValidationResult.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Helpers\\Results\\ValidationResult.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\Results\\ValidationResult.cs",
+              "RelativeToolTip": "ChatApi\\Helpers\\Results\\ValidationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:19:18.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\Message.cs",
+              "RelativeToolTip": "ChatApi\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:04:31.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Models\\User.cs",
+              "RelativeToolTip": "ChatApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:03:49.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Program.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Program.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Program.cs",
+              "RelativeToolTip": "ChatApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:59:27.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "ChatApi\\Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "ChatApi\\Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T19:08:09.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\.env",
+              "RelativeDocumentMoniker": "ChatApi\\.env",
+              "ToolTip": "C:\\Users\\naaan\\source\\Chat\\ChatApi\\.env",
+              "RelativeToolTip": "ChatApi\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-13T18:04:59.798Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1357,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 174,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
